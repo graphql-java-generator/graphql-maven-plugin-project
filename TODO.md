@@ -5,8 +5,19 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
+Manage these warnings :
+[INFO]
+[ERROR] Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+[ERROR] WARNING: A Java agent has been loaded dynamically (C:\Users\egauthier\.m2\repository\net\bytebuddy\byte-buddy-agent\1.18.17\byte-buddy-agent-1.18.17.jar)
+[ERROR] WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+[ERROR] WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+[ERROR] WARNING: Dynamic loading of agents will be disallowed by default in a future release
+
+
+
+
 Here are the next tasks listed, as a TODO list:
-* Gradle: the plugin goals should run after the clean goal (otherwise the clean goal deletes the generated code)
+* Gradle: Manage the [Declaring compatibility with Gradle features](https://docs.gradle.org/current/userguide/publishing_gradle_plugins.html#declaring_feature_compatibility)
 * [Gradle] issue #14 : build is not compatible with the `--configuration-cache` gradle parameter (experimental feature)
 * Empty the server Spring autoconfiguration class: controllers apparently can't be defined through bean declaration there. So this class content is currently useless
 * Correct the link to the `ignoredSpringMappings` in the wiki (FAQ Server)
